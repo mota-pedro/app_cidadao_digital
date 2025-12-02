@@ -1,5 +1,7 @@
 import 'dart:async';
 
+import 'package:app_cidadao_digital/screens/about_screen.dart';
+import 'package:app_cidadao_digital/screens/account_screen.dart';
 import 'package:app_cidadao_digital/screens/services_screen.dart';
 import 'package:flutter/material.dart';
 
@@ -118,9 +120,9 @@ class _HomeScreenState extends State<HomeScreen> {
   Widget _buildScreen() {
     switch (selectedScreen) {
       case "ACCOUNT":
-        return Center(child: Text("Minha Área"));
+        return AccountScreen();
       case "ABOUT":
-        return Center(child: Text("Sobre Nós"));
+        return AboutScreen();
       case "HOME":
       default:
         return ServicesScreen();

@@ -42,7 +42,7 @@ class _LoginScreenState extends State<LoginScreen> {
           ),
         ),
       );
-      if (_emailController.text == "usuario@gmail.com" && _passwordController.text == "1") {
+      if (_emailController.text == "teste@gmail.com" && _passwordController.text == "1") {
         Navigator.of(context).push(MaterialPageRoute(builder: (context) => HomeScreen()));
       } else {
         setState(() {
